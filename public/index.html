@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="./style.css">
+</head>
+
+<body>
+    <header></header>
+    <main>
+        <div>
+            <input type="text" placeholder="felhasználónév" name="usernameInput" id="usernameInput">
+            <input type="password" placeholder="jelszó" name="passwordInput" id="passwordInput">
+            <button onclick="login()">Bejelentkezés</button>
+            <button onclick="reg()">Regisztráció</button>
+            <button onclick="titok()">Mutasd meg a titkot</button>
+            <button onclick="biztonsag()">Ez itt biztonságban van</button>
+        </div>
+        <div class="row">
+            <div><ul id="userList"></ul></div>
+            <div>
+                <input type="text" id="subjectInput" name="subjectInput" placeholder="Tantárgy neve">
+                <button onclick="createSubject()">Létrehozás</button>
+                <ul id="subjectList"></ul>
+            </div>
+            <div></div>
+            <div></div>
+        </div>
+    </main>
+    <footer></footer>
+    <script src="script.js"></script>
+</body>
+
+</html>
